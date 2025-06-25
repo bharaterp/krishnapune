@@ -2458,3 +2458,26 @@ h1.about-title {
 #overlay.active {
     display: block;
 }
+
+.parts-table table {
+  background-color: #fff0;
+  border-collapse: collapse;
+  border-spacing: 0;
+  font-size: .9em;
+  margin-block-end:15px;width: 100%
+}
+
+.parts-table table td {
+  border: 1px solid hsl(0 0% 50%/.502);
+  line-height: 1.5;
+  padding: 15px;
+  vertical-align: top
+}
+
+.parts-table table tbody>tr:nth-child(odd)>td {
+  background-color: hsl(0 0% 50%/.071)
+}
+
+.parts-table table tbody tr:hover>td {
+  background-color: hsl(0 0% 50%/.102)
+}
