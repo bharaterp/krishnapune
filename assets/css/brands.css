@@ -2481,3 +2481,12 @@ h1.about-title {
 .parts-table table tbody tr:hover>td {
   background-color: hsl(0 0% 50%/.102)
 }
+
+.omron-products table td img {
+  width: 250px;
+  height: 250px;
+}
+.omron-products table td h6 {
+  margin-top: 8px;
+  text-align: center;
+}
