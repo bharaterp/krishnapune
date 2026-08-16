@@ -1,0 +1,590 @@
+{
+  "productName": "Balluff",
+  "bannerImg": "/assets/images/banner/baluff_banner.png",
+  "title": "",
+  "categories": [
+    {
+      "name": "Parts",
+      "products": [
+        {
+          "name": "BES 516-300-S135-S4-D",
+          "partNumber": "BHS001L",
+          "shortDescription": "BES High Pressure 3-Wire M12 Inductive Proximity Sensor",
+          "details": "This range of M12 cylindrical inductive proximity sensors from the BALLUFF BES series are designed to with stand pressures up to 500 bars and are perfect to be used in a wide variety of metal detection applications with in high pressure industrial environments.",
+          "images": [
+            "/assets/images/products/Balluff_BES_516-300-S135-S4-D.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": [
+              {
+                "label": "diameter",
+                "value": "12mm"
+              },
+              {
+                "label": "sensing range",
+                "value": "500 bar"
+              },
+              {
+                "label": "pressure rating",
+                "value": "500 bar"
+              },
+              {
+                "label": "output",
+                "value": "PNP, NO (3-wire)"
+              },
+              {
+                "label": "power supply",
+                "value": "10÷30 VDC"
+              },
+              {
+                "label": "material",
+                "value": "stainless steel"
+              },
+              {
+                "label": "type",
+                "value": "flush mounted"
+              },
+              {
+                "label": "electrical connection",
+                "value": "M12x1-Male, 4-pole"
+              }
+            ]
+          }
+        },
+        {
+          "name": "BES 516-200-S2/1.250″-S21",
+          "partNumber": "BHS0008",
+          "shortDescription": "Inductive Sensor, 2 mm Range, Flush, NPN-NO, 10-30 VAC, BES Series",
+          "details": "",
+          "images": [
+            "/assets/images/products/70811890.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": [
+              {
+                "label": "Alternate Mfr Part Number",
+                "value": "BES 516-200-S2/1.250″-S21"
+              },
+              {
+                "label": "Body Style",
+                "value": "Cylindrical"
+              },
+              {
+                "label": "Connection Type",
+                "value": "Micro 1/2 in 3-Pin"
+              },
+              {
+                "label": "Housing Material",
+                "value": "Stainless Steel"
+              },
+              {
+                "label": "IP Rating",
+                "value": "IP67"
+              },
+              {
+                "label": "Measurement Range",
+                "value": "2 mm"
+              },
+              {
+                "label": "Mounting Style",
+                "value": "Flush Shielded"
+              },
+              {
+                "label": "Output",
+                "value": "NPN-NO"
+              }
+            ]
+          }
+        },
+        {
+          "name": "BES 516-200-S2/2.875″-S21",
+          "partNumber": "BHS0013",
+          "shortDescription": "Inductive Sensor, 2 mm Range, Flush, NPN-NO, 10-30 VAC, BES Series",
+          "details": "",
+          "images": [
+            "/assets/images/products/70811890.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+        {
+          "name": "BSW 819-493-09L3",
+          "partNumber": "",
+          "shortDescription": "Mechanical rotary cam switch",
+          "details": "",
+          "images": [
+            "assets/images/products/balluff-bsw-819-493-09l3.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+        {
+          "name": "BNS 819-B04-L12-61-12-10",
+          "partNumber": "BNS02A7",
+          "shortDescription": "Mechanical row-position counters with up to 16 switching points are the classics of automation.",
+          "details": "",
+          "images": [
+            "assets/images/products/balluff-bns-819-b04-l12-61-12-10.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+        {
+          "name": "BMF 21K-PS-C-2-S49",
+          "partNumber": "BMF0029",
+          "shortDescription": "Balluff cylinder sensors for round cylinders.",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bmf-21k-ps-c-2-s49.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+        {
+          "name": "BNS 819-B02-D12-61-12-10",
+          "partNumber": "BNS026R",
+          "shortDescription": "Limit Switch; Plunger Chisel; 2 Pos; BNS 819-B02-D12-61-12-10",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bns-819-b02-d12-61-12-10.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+        {
+          "name": "BNS 819-FD-60-101",
+          "partNumber": "BNS0003",
+          "shortDescription": "Mechanical position switches are the classics of automation.",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bns-819-fd-60-101.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+        {
+          "name": "BOS 23K-PA-RH10-S4",
+          "partNumber": "BOS01FL",
+          "shortDescription": "Diffuse sensors with background suppression ensure reliable detection",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bos-23k-pa-rh10-s4.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+         {
+          "name": "BAM MB-XO-007-B05-4",
+          "partNumber": "BAM01FM",
+          "shortDescription": "UNSPSC Code: 31160000",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bam-mb-xo-007-b05-4.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+
+
+        {
+          "name": "BTL6-A500-M0750-PF-S115",
+          "partNumber": "BTL0UP7",
+          "shortDescription": "Micropulse transducer BTL0UP7",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-btl6-a500-m0750-pf-s115.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+
+        {
+          "name": "BKS-S115-PU-15",
+          "partNumber": "BCC00YJ",
+          "shortDescription": "Reliable transmission of signals, data and power.",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bks-s115-pu-15.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+         {
+          "name": "BCS S04K501-PSCFNG-S04G-T50",
+          "partNumber": "BCS011F",
+          "shortDescription": "Smart Level sensors detect liquids in direct contact",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bcs-s04k501-pscfng-s04g-t50.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+        {
+          "name": "BES M12MI-PSC40B-BV02",
+          "partNumber": "BES0064",
+          "shortDescription": "Inductive sensors are ideal for object detection",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bes-m12mi-psc40b-bv02.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+
+
+        {
+          "name": "BCC M425-0000-1A-004-VX8334-050",
+          "partNumber": "BCC034U",
+          "shortDescription": "Jacket Material: PVC",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bcc-m425-0000-1a-004-vx8334-050.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+
+        {
+          "name": "BES M18EI-PSC72B-S04G-S01",
+          "partNumber": "BES02NK",
+          "shortDescription": "Withstand a pressure of up to 500 bar.",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bes-m18ei-psc72b-s04g-s01.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+
+        {
+          "name": "BTL7-E501-M0200-P-KA05",
+          "partNumber": "BTL1RUP",
+          "shortDescription": "Linear position sensors with a profile design are contact-free",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-btl7-e501-m0200-p-ka05.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+        {
+          "name": "BCS M12B4I1-PSC40D-EP02",
+          "partNumber": "BCS00R4",
+          "shortDescription": "Capacitive sensors for object detection feature a straight-line electrical field.",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bcs-m12b4i1-psc40d-ep02.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+
+        {
+          "name": "BES R04KC-PSC15B-EP00,2-GS26",
+          "partNumber": "BES01YC",
+          "shortDescription": "Ideal for object detection in metal areas.",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bes-r04kc-psc15b-ep00-2-gs26.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+        {
+          "name": "BSI R11A0-XB-CXP360-S75G",
+          "partNumber": "BSI0004",
+          "shortDescription": "Inclination sensors with one measuring axis",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bsi-r11a0-xb-cxp360-s75g-2.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+        {
+          "name": "BTL-P-1013-4R",
+          "partNumber": "BAM013L",
+          "shortDescription": "Standard Magnet for rod are ideal for object detection",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-btl-p-1013-4r.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+         {
+          "name": "BTL5-Q5652-M0610-P-S140",
+          "partNumber": "BTL04E6",
+          "shortDescription": "Magnetostrictive linear position sensors in profile design",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-btl5-q5652-m0610-p-s140.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+         {
+          "name": "BTL6-A110-M1400-A1-S115",
+          "partNumber": "BTL004M",
+          "shortDescription": "MAGNETOSTRICTIVE POSITION SENSOR",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-btl6-a110-m1400-a1-s115.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+
+        {
+          "name": "BCC M445-0000-2A-000-41X575-000",
+          "partNumber": "BCC06ZK",
+          "shortDescription": "FIELD-ATTACHABLE CONNECTORS",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bcc-m445-0000-2a-000-41x575-000.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+         {
+          "name": "BES M12MI-PSC40B-S04G",
+          "partNumber": "BES0068",
+          "shortDescription": "Inductive standard sensors with preferred types",
+          "details": "",
+          "images": [
+            "/assets/images/products/balluff-bes-m12mi-psc40b-s04g.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        }
+      ]
+    },
+     {
+      "name": "Sensors",
+      "products": [
+        {
+          "name": "BAW M12ME-UAI50B-S04G",
+          "partNumber": "BAW004H",
+          "shortDescription": "Inductive distance sensors",
+          "details": "",
+          "images": [
+            "/assets/images/products/48496_01_P_00_00_00.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+        {
+          "name": "BCS M30B4M2-PPM20C-S04G",
+          "partNumber": "BCS004T",
+          "shortDescription": "Cylindrical version with M30 thread",
+          "details": "",
+          "images": [
+            "/assets/images/products/44691_00_P_00_00_00.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+        {
+          "name": "BMF 21K-PS-C-2-S49",
+          "partNumber": "BMF0029",
+          "shortDescription": "For tie rod cylinders",
+          "details": "",
+          "images": [
+            "/assets/images/products/40537_00_P_00_00_00.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+
+        {
+          "name": "BMF 305K-PS-C-2-SA2-S49-00,3",
+          "partNumber": "BMF005L",
+          "shortDescription": "Cylinder sensors for multiple slot shapes",
+          "details": "",
+          "images": [
+            "/assets/images/products/40947_00_P_00_00_00.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+        {
+          "name": "BNS 819-B02-R08-40-11",
+          "partNumber": "BNS01R5",
+          "shortDescription": "Mechanical multiple position limit switches",
+          "details": "",
+          "images": [
+            "/assets/images/products/54136_00_P_00_00_00.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+         {
+          "name": "BOD 23K-LA01-S92",
+          "partNumber": "BOD001N",
+          "shortDescription": "Distance sensors with plastic housing and red light laser for washdown",
+          "details": "",
+          "images": [
+            "/assets/images/products/50823_02_P_00_00_00.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+
+         {
+          "name": "BOS 26K-PA-1HC-S4-C",
+          "partNumber": "BOS0089",
+          "shortDescription": "Cubic diffuse sensors with different light types up to 60 cm range",
+          "details": "",
+          "images": [
+            "/assets/images/products/42503_00_P_00_00_00.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+
+         {
+          "name": "BOS R090K-PU-RH10-S75",
+          "partNumber": "BOS029M",
+          "shortDescription": "Cubical diffuse sensors with different types of light up to 1 m range",
+          "details": "",
+          "images": [
+            "/assets/images/products/58432_00_P_white_00_00.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+
+         {
+          "name": "BTL5-Q1131-M0610-Z-S140",
+          "partNumber": "BTL0626",
+          "shortDescription": "Linear inductive encoder",
+          "details": "",
+          "images": [
+            "/assets/images/products/micropulse_stab_A8_B.jpg"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+
+        {
+          "name": "BUS R06K1-PPX-02/007-S75G",
+          "partNumber": "BUS0021",
+          "shortDescription": "Cubic version and analog or digital output",
+          "details": "",
+          "images": [
+            "/assets/images/products/48924_02_P_00_00_00.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        },
+
+
+         {
+          "name": "BTL C1 - Profil PF - Analog",
+          "partNumber": "",
+          "shortDescription": "Magnetostrictive linear position sensors in profile housing",
+          "details": "",
+          "images": [
+            "/assets/images/products/BTL_Basic_Profile_PF_S115.webp"
+          ],
+          "specifications": {
+            "title": "",
+            "details": []
+          }
+        }
+      ]
+    }
+  ]
+}
